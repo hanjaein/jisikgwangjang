@@ -1,6 +1,6 @@
 {
   "keyword": "복재성",
-  "checked_at": "2026-12-07T15:29:40+00:00",
+  "checked_at": "2026-12-08T04:35:22+00:00",
   "count": 17,
   "items": [
     {
@@ -36,20 +36,20 @@
     {
       "rank": 6,
       "type": "블로그",
-      "title": "1일 전",
-      "url": "https://blog.naver.com/bokdotcom/224506813852"
-    },
-    {
-      "rank": 7,
-      "type": "블로그",
       "title": "2일 전",
       "url": "https://blog.naver.com/olives123/224505990351"
     },
     {
+      "rank": 7,
+      "type": "블로그",
+      "title": "1일 전",
+      "url": "https://blog.naver.com/bokdotcom/224506813852"
+    },
+    {
       "rank": 8,
       "type": "블로그",
-      "title": "6일 전",
-      "url": "https://blog.naver.com/choice-815/224500585503"
+      "title": "5일 전",
+      "url": "https://blog.naver.com/saveworld_ngo/224503235147"
     },
     {
       "rank": 9,
@@ -60,50 +60,50 @@
     {
       "rank": 10,
       "type": "블로그",
-      "title": "5일 전",
-      "url": "https://blog.naver.com/saveworld_ngo/224503235147"
+      "title": "6일 전",
+      "url": "https://blog.naver.com/choice-815/224500585503"
     },
     {
       "rank": 11,
-      "type": "블로그",
-      "title": "5일 전",
-      "url": "https://blog.naver.com/cooljay7/224502508411"
-    },
-    {
-      "rank": 12,
       "type": "블로그",
       "title": "4일 전",
       "url": "https://blog.naver.com/bokdotcom/224504215891"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "type": "블로그",
       "title": "3주 전",
       "url": "https://blog.naver.com/happykoreaon/224489039310"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "type": "블로그",
       "title": "3주 전",
       "url": "https://blog.naver.com/choice-815/224489101892"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "type": "블로그",
       "title": "3주 전",
       "url": "https://blog.naver.com/tkdgns2166/224488983530"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "type": "블로그",
       "title": "4주 전",
       "url": "https://blog.naver.com/hee_b_/224474311571"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "type": "블로그",
       "title": "2주 전",
       "url": "https://blog.naver.com/olives123/224489150518"
+    },
+    {
+      "rank": 17,
+      "type": "블로그",
+      "title": "2026.11.05.",
+      "url": "https://blog.naver.com/cyndi99/224466560604"
     }
   ]
 }
