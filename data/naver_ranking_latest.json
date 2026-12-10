@@ -1,13 +1,55 @@
 {
   "keyword": "복재성",
-  "checked_at": "2026-12-10T04:43:05+00:00",
-  "count": 1,
+  "checked_at": "2026-12-10T20:19:54+00:00",
+  "count": 8,
   "items": [
     {
       "rank": 1,
       "type": "뉴스",
       "title": "네이버뉴스",
       "url": "https://n.news.naver.com/mnews/article/029/0003062572"
+    },
+    {
+      "rank": 2,
+      "type": "블로그",
+      "title": "1일 전",
+      "url": "https://blog.naver.com/tndls234/224511322533"
+    },
+    {
+      "rank": 3,
+      "type": "블로그",
+      "title": "1일 전",
+      "url": "https://blog.naver.com/parkmiso215/224510887561"
+    },
+    {
+      "rank": 4,
+      "type": "블로그",
+      "title": "3일 전",
+      "url": "https://blog.naver.com/hinfomax_/224508832367"
+    },
+    {
+      "rank": 5,
+      "type": "블로그",
+      "title": "2주 전",
+      "url": "https://blog.naver.com/wow18/224501386817"
+    },
+    {
+      "rank": 6,
+      "type": "블로그",
+      "title": "1일 전",
+      "url": "https://blog.naver.com/sangsangri/224511670431"
+    },
+    {
+      "rank": 7,
+      "type": "블로그",
+      "title": "2일 전",
+      "url": "https://blog.naver.com/0902ab/224509585157"
+    },
+    {
+      "rank": 8,
+      "type": "블로그",
+      "title": "2주 전",
+      "url": "https://blog.naver.com/saveworld_ngo/224503235147"
     }
   ]
 }
