@@ -1,7 +1,7 @@
 {
   "keyword": "복재성",
-  "checked_at": "2026-12-10T20:19:54+00:00",
-  "count": 8,
+  "checked_at": "2026-12-11T10:28:40+00:00",
+  "count": 10,
   "items": [
     {
       "rank": 1,
@@ -11,45 +11,57 @@
     },
     {
       "rank": 2,
+      "type": "인플루언서",
+      "title": "별해식당",
+      "url": "https://in.naver.com/kje092822551"
+    },
+    {
+      "rank": 3,
+      "type": "블로그",
+      "title": "5시간 전",
+      "url": "https://blog.naver.com/kje092822551/224512362877"
+    },
+    {
+      "rank": 4,
       "type": "블로그",
       "title": "1일 전",
       "url": "https://blog.naver.com/tndls234/224511322533"
     },
     {
-      "rank": 3,
-      "type": "블로그",
-      "title": "1일 전",
-      "url": "https://blog.naver.com/parkmiso215/224510887561"
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "type": "블로그",
       "title": "3일 전",
       "url": "https://blog.naver.com/hinfomax_/224508832367"
     },
     {
-      "rank": 5,
-      "type": "블로그",
-      "title": "2주 전",
-      "url": "https://blog.naver.com/wow18/224501386817"
-    },
-    {
       "rank": 6,
       "type": "블로그",
-      "title": "1일 전",
-      "url": "https://blog.naver.com/sangsangri/224511670431"
+      "title": "찌닛 블로그",
+      "url": "https://blog.naver.com/wls0109146"
     },
     {
       "rank": 7,
       "type": "블로그",
-      "title": "2일 전",
-      "url": "https://blog.naver.com/0902ab/224509585157"
+      "title": "3시간 전",
+      "url": "https://blog.naver.com/wls0109146/224512578994"
     },
     {
       "rank": 8,
       "type": "블로그",
-      "title": "2주 전",
-      "url": "https://blog.naver.com/saveworld_ngo/224503235147"
+      "title": "11시간 전",
+      "url": "https://blog.naver.com/54fany/224512018691"
+    },
+    {
+      "rank": 9,
+      "type": "블로그",
+      "title": "셜리의 요리노트",
+      "url": "https://blog.naver.com/shally10004"
+    },
+    {
+      "rank": 10,
+      "type": "블로그",
+      "title": "3시간 전",
+      "url": "https://blog.naver.com/shally10004/224512592813"
     }
   ]
 }
