@@ -1,6 +1,6 @@
 {
   "keyword": "복재성",
-  "checked_at": "2026-12-31T10:16:11+00:00",
+  "checked_at": "2026-12-31T17:58:06+00:00",
   "count": 7,
   "items": [
     {
@@ -12,38 +12,38 @@
     {
       "rank": 2,
       "type": "블로그",
-      "title": "7시간 전",
+      "title": "1일 전",
       "url": "https://blog.naver.com/hinfomax_/224537919860"
     },
     {
       "rank": 3,
       "type": "블로그",
-      "title": "2주 전",
-      "url": "https://blog.naver.com/hinfomax_/224522182251"
-    },
-    {
-      "rank": 4,
-      "type": "블로그",
-      "title": "3주 전",
+      "title": "4주 전",
       "url": "https://blog.naver.com/tndls234/224511322533"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "type": "블로그",
       "title": "4주 전",
       "url": "https://blog.naver.com/wow18/224501386817"
     },
     {
+      "rank": 5,
+      "type": "블로그",
+      "title": "2주 전",
+      "url": "https://blog.naver.com/hinfomax_/224522182251"
+    },
+    {
       "rank": 6,
       "type": "블로그",
       "title": "4주 전",
-      "url": "https://blog.naver.com/vjvloow/224500471789"
+      "url": "https://blog.naver.com/kmenews99/224504026676"
     },
     {
       "rank": 7,
       "type": "블로그",
       "title": "4주 전",
-      "url": "https://blog.naver.com/kmenews99/224504026676"
+      "url": "https://blog.naver.com/vjvloow/224500471789"
     }
   ]
 }
